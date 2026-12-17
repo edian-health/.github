@@ -10,6 +10,10 @@
 
 <!-- What you did to check it works. -->
 
+## Risk and rollback
+
+<!-- Low / medium / high. How to undo this if it goes wrong (for example: revert this pull request and redeploy). -->
+
 ## Security check
 
 - [ ] No passwords, API keys or other secrets have been added to the code
